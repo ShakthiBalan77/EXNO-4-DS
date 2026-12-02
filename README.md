@@ -135,4 +135,4 @@ print("L2 Selection:", X.columns[ridge.get_support()].tolist())
 <img width="771" height="73" alt="image" src="https://github.com/user-attachments/assets/0a7af215-5c99-4c61-912c-31883ece4c58" />
 
 # RESULT:
-      The program has been excecuted successfully and the results were obtained.
+The program has been excecuted successfully and the results were obtained.
